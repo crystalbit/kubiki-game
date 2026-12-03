@@ -1,4 +1,4 @@
-const C = 'kubiki-v11';
+const C = 'kubiki-v12';
 const FILES = ['./', './index.html', './icon.png', './manifest.json'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
